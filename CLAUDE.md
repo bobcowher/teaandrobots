@@ -82,6 +82,11 @@ draft: false
 - Posts (`/posts/`): add `tags: ["tag1", "tag2"]` as appropriate.
 - Use `YYYY-MM-DD` date format unless the original had a full timestamp.
 
+### AI disclosure
+
+- Posts written mostly by AI start with `{{< ai-disclosure >}}` on the first line after the front matter.
+- The wording lives in `layouts/shortcodes/ai-disclosure.html`. Edit it there, not in individual posts.
+
 ### Headings
 
 - `##` for major sections, `###` for subsections. Never use `#` (the title is already h1).
