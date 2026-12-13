@@ -41,7 +41,7 @@ Put these in the matching subfolder of PrusaSlicer's config folder (**Help → S
 
 The filament preset is calibrated for my Elegoo PLA+ (235 °C first layer, 220 °C after, 65 °C bed, flow 0.98, pressure advance 0.024). Run your own flow and pressure advance calibrations and swap in your numbers.
 
-The print preset is Prusa's **0.20mm STRUCTURAL @MK4S** with organic supports, 5 perimeters, 6 bottom layers, and 30% gyroid. The stock STRUCTURAL preset with organic supports works too.
+The print preset is Prusa's **0.20mm STRUCTURAL @MK4S** with organic supports, 5 perimeters, 6 bottom layers, and 30% gyroid. The stock STRUCTURAL preset with organic supports works too, but set **Support material → First layer expansion** to 0 (Expert mode). Otherwise the support's first layer can spread under the edge of the part, and that part of the part starts a layer up, on top of the support.
 
 ### Option 2: Build it yourself
 
